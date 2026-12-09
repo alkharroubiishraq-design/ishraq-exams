@@ -232,6 +232,34 @@ window.EW_GRADES = [
           { n: 2, title: "الوحدة 2", file: "Grade5-English-World-Unit-2.pdf", cover: "grade5-english-world-unit-2", size: "630 KB", pages: 7, tag: "In the mountains" },
           { n: 3, title: "الوحدة 3", file: "Grade5-English-World-Unit-3.pdf", cover: "grade5-english-world-unit-3", size: "630 KB", pages: 7, tag: "Tunnels and bridges" }
         ]
+      },
+      {
+        id: "ew5-units-2",
+        subject: "English World 5",
+        title: "نماذج الوحدات",
+        term: "نموذج شامل لكل وحدة من 30 علامة: قراءة، معاني، إملاء، قواعد وكتابة",
+        units: "الوحدات من 4 إلى 6",
+        dir: "files/grade5/english-world/",
+        zip: { file: "Grade5-English-World-Units-4-6-PDF.zip", size: "1.8 MB" },
+        models: [
+          { n: 4, title: "الوحدة 4", file: "Grade5-English-World-Unit-4.pdf", cover: "grade5-english-world-unit-4", size: "635 KB", pages: 8, tag: "Astonishing structures" },
+          { n: 5, title: "الوحدة 5", file: "Grade5-English-World-Unit-5.pdf", cover: "grade5-english-world-unit-5", size: "635 KB", pages: 8, tag: "A story from the ancient world" },
+          { n: 6, title: "الوحدة 6", file: "Grade5-English-World-Unit-6.pdf", cover: "grade5-english-world-unit-6", size: "630 KB", pages: 7, tag: "A legend from the ancient world" }
+        ]
+      },
+      {
+        id: "ew5-final",
+        subject: "English World 5",
+        title: "الامتحان النهائي - الفصل الأول",
+        term: "ثلاثة نماذج نهائية من 80 علامة، مع الإجابات في آخر كل نموذج",
+        units: "النموذجان 1 و2: الوحدتان 3 و4 · النموذج 3: من الوحدة 3 إلى 6",
+        dir: "files/grade5/english-world/",
+        zip: { file: "Grade5-English-World-Final-PDF.zip", size: "1.8 MB" },
+        models: [
+          { n: 1, title: "النموذج النهائي 1", file: "Grade5-English-World-Final-Model-1.pdf", cover: "grade5-english-world-final-1", size: "635 KB", pages: 10, tag: "Units 3-4" },
+          { n: 2, title: "النموذج النهائي 2", file: "Grade5-English-World-Final-Model-2.pdf", cover: "grade5-english-world-final-2", size: "635 KB", pages: 10, tag: "Units 3-4" },
+          { n: 3, title: "النموذج النهائي 3", file: "Grade5-English-World-Final-Model-3.pdf", cover: "grade5-english-world-final-3", size: "635 KB", pages: 10, tag: "Units 3-6" }
+        ]
       }
     ]
   },
@@ -253,6 +281,34 @@ window.EW_GRADES = [
           { n: 1, title: "الوحدة 1", file: "Grade6-English-World-Unit-1.pdf", cover: "grade6-english-world-unit-1", size: "630 KB", pages: 8, tag: "Heat in the Earth" },
           { n: 2, title: "الوحدة 2", file: "Grade6-English-World-Unit-2.pdf", cover: "grade6-english-world-unit-2", size: "630 KB", pages: 8, tag: "Energy from nature" },
           { n: 3, title: "الوحدة 3", file: "Grade6-English-World-Unit-3.pdf", cover: "grade6-english-world-unit-3", size: "635 KB", pages: 7, tag: "What is going to happen next?" }
+        ]
+      },
+      {
+        id: "ew6-units-2",
+        subject: "English World 6",
+        title: "نماذج الوحدات",
+        term: "نموذج شامل لكل وحدة من 30 علامة: قراءة، معاني، إملاء، قواعد وكتابة",
+        units: "الوحدات من 4 إلى 6",
+        dir: "files/grade6/english-world/",
+        zip: { file: "Grade6-English-World-Units-4-6-PDF.zip", size: "1.8 MB" },
+        models: [
+          { n: 4, title: "الوحدة 4", file: "Grade6-English-World-Unit-4.pdf", cover: "grade6-english-world-unit-4", size: "635 KB", pages: 7, tag: "Forest animals in danger" },
+          { n: 5, title: "الوحدة 5", file: "Grade6-English-World-Unit-5.pdf", cover: "grade6-english-world-unit-5", size: "635 KB", pages: 8, tag: "Patterns" },
+          { n: 6, title: "الوحدة 6", file: "Grade6-English-World-Unit-6.pdf", cover: "grade6-english-world-unit-6", size: "635 KB", pages: 8, tag: "What is in a play?" }
+        ]
+      },
+      {
+        id: "ew6-final",
+        subject: "English World 6",
+        title: "الامتحان النهائي - الفصل الأول",
+        term: "ثلاثة نماذج نهائية من 80 علامة، مع الإجابات في آخر كل نموذج",
+        units: "النموذجان 1 و2: الوحدتان 3 و4 · النموذج 3: من الوحدة 3 إلى 6",
+        dir: "files/grade6/english-world/",
+        zip: { file: "Grade6-English-World-Final-PDF.zip", size: "1.8 MB" },
+        models: [
+          { n: 1, title: "النموذج النهائي 1", file: "Grade6-English-World-Final-Model-1.pdf", cover: "grade6-english-world-final-1", size: "635 KB", pages: 10, tag: "Units 3-4" },
+          { n: 2, title: "النموذج النهائي 2", file: "Grade6-English-World-Final-Model-2.pdf", cover: "grade6-english-world-final-2", size: "635 KB", pages: 10, tag: "Units 3-4" },
+          { n: 3, title: "النموذج النهائي 3", file: "Grade6-English-World-Final-Model-3.pdf", cover: "grade6-english-world-final-3", size: "635 KB", pages: 10, tag: "Units 3-6" }
         ]
       }
     ]
@@ -276,6 +332,34 @@ window.EW_GRADES = [
           { n: 2, title: "الوحدة 2", file: "Grade7-English-World-Unit-2.pdf", cover: "grade7-english-world-unit-2", size: "635 KB", pages: 8, tag: "The man at the fountain" },
           { n: 3, title: "الوحدة 3", file: "Grade7-English-World-Unit-3.pdf", cover: "grade7-english-world-unit-3", size: "635 KB", pages: 8, tag: "Endangered animals" }
         ]
+      },
+      {
+        id: "ew7-units-2",
+        subject: "English World 7",
+        title: "نماذج الوحدات",
+        term: "نموذج شامل لكل وحدة من 30 علامة: قراءة، معاني، إملاء، قواعد وكتابة",
+        units: "الوحدات من 4 إلى 6",
+        dir: "files/grade7/english-world/",
+        zip: { file: "Grade7-English-World-Units-4-6-PDF.zip", size: "1.8 MB" },
+        models: [
+          { n: 4, title: "الوحدة 4", file: "Grade7-English-World-Unit-4.pdf", cover: "grade7-english-world-unit-4", size: "635 KB", pages: 8, tag: "Advertisements" },
+          { n: 5, title: "الوحدة 5", file: "Grade7-English-World-Unit-5.pdf", cover: "grade7-english-world-unit-5", size: "635 KB", pages: 8, tag: "Great lives" },
+          { n: 6, title: "الوحدة 6", file: "Grade7-English-World-Unit-6.pdf", cover: "grade7-english-world-unit-6", size: "635 KB", pages: 8, tag: "What a character!" }
+        ]
+      },
+      {
+        id: "ew7-final",
+        subject: "English World 7",
+        title: "الامتحان النهائي - الفصل الأول",
+        term: "ثلاثة نماذج نهائية من 80 علامة، مع الإجابات في آخر كل نموذج",
+        units: "النموذجان 1 و2: الوحدتان 3 و4 · النموذج 3: من الوحدة 3 إلى 6",
+        dir: "files/grade7/english-world/",
+        zip: { file: "Grade7-English-World-Final-PDF.zip", size: "1.8 MB" },
+        models: [
+          { n: 1, title: "النموذج النهائي 1", file: "Grade7-English-World-Final-Model-1.pdf", cover: "grade7-english-world-final-1", size: "635 KB", pages: 10, tag: "Units 3-4" },
+          { n: 2, title: "النموذج النهائي 2", file: "Grade7-English-World-Final-Model-2.pdf", cover: "grade7-english-world-final-2", size: "635 KB", pages: 10, tag: "Units 3-4" },
+          { n: 3, title: "النموذج النهائي 3", file: "Grade7-English-World-Final-Model-3.pdf", cover: "grade7-english-world-final-3", size: "635 KB", pages: 10, tag: "Units 3-6" }
+        ]
       }
     ]
   },
@@ -297,6 +381,34 @@ window.EW_GRADES = [
           { n: 1, title: "الوحدة 1", file: "Grade8-English-World-Unit-1.pdf", cover: "grade8-english-world-unit-1", size: "640 KB", pages: 9, tag: "A website project" },
           { n: 2, title: "الوحدة 2", file: "Grade8-English-World-Unit-2.pdf", cover: "grade8-english-world-unit-2", size: "640 KB", pages: 9, tag: "We love New York" },
           { n: 3, title: "الوحدة 3", file: "Grade8-English-World-Unit-3.pdf", cover: "grade8-english-world-unit-3", size: "645 KB", pages: 9, tag: "Different places" }
+        ]
+      },
+      {
+        id: "ew8-units-2",
+        subject: "English World 8",
+        title: "نماذج الوحدات",
+        term: "نموذج شامل لكل وحدة من 60 علامة: قراءة، معاني، إملاء، قواعد وكتابة",
+        units: "الوحدات من 4 إلى 6",
+        dir: "files/grade8/english-world/",
+        zip: { file: "Grade8-English-World-Units-4-6-PDF.zip", size: "1.8 MB" },
+        models: [
+          { n: 4, title: "الوحدة 4", file: "Grade8-English-World-Unit-4.pdf", cover: "grade8-english-world-unit-4", size: "640 KB", pages: 9, tag: "A great destination" },
+          { n: 5, title: "الوحدة 5", file: "Grade8-English-World-Unit-5.pdf", cover: "grade8-english-world-unit-5", size: "645 KB", pages: 9, tag: "Beyond this world" },
+          { n: 6, title: "الوحدة 6", file: "Grade8-English-World-Unit-6.pdf", cover: "grade8-english-world-unit-6", size: "640 KB", pages: 9, tag: "I remember" }
+        ]
+      },
+      {
+        id: "ew8-final",
+        subject: "English World 8",
+        title: "الامتحان النهائي - الفصل الأول",
+        term: "ثلاثة نماذج نهائية من 80 علامة، مع الإجابات في آخر كل نموذج",
+        units: "النموذجان 1 و2: الوحدتان 3 و4 · النموذج 3: من الوحدة 3 إلى 6",
+        dir: "files/grade8/english-world/",
+        zip: { file: "Grade8-English-World-Final-PDF.zip", size: "1.8 MB" },
+        models: [
+          { n: 1, title: "النموذج النهائي 1", file: "Grade8-English-World-Final-Model-1.pdf", cover: "grade8-english-world-final-1", size: "635 KB", pages: 10, tag: "Units 3-4" },
+          { n: 2, title: "النموذج النهائي 2", file: "Grade8-English-World-Final-Model-2.pdf", cover: "grade8-english-world-final-2", size: "640 KB", pages: 10, tag: "Units 3-4" },
+          { n: 3, title: "النموذج النهائي 3", file: "Grade8-English-World-Final-Model-3.pdf", cover: "grade8-english-world-final-3", size: "635 KB", pages: 10, tag: "Units 3-6" }
         ]
       }
     ]
@@ -320,6 +432,33 @@ window.EW_GRADES = [
           { n: 2, title: "الوحدة 2", file: "Grade9-English-World-Unit-2.pdf", cover: "grade9-english-world-unit-2", size: "650 KB", pages: 10, tag: "Music" },
           { n: 3, title: "الوحدة 3", file: "Grade9-English-World-Unit-3.pdf", cover: "grade9-english-world-unit-3", size: "645 KB", pages: 9, tag: "It's a mystery ..." }
         ]
+      },
+      {
+        id: "ew9-units-2",
+        subject: "English World 9",
+        title: "نماذج الوحدات",
+        term: "نموذج شامل لكل وحدة من 60 علامة: قراءة، معاني، إملاء، قواعد وكتابة",
+        units: "الوحدات من 4 إلى 5",
+        dir: "files/grade9/english-world/",
+        zip: { file: "Grade9-English-World-Units-4-5-PDF.zip", size: "1.2 MB" },
+        models: [
+          { n: 4, title: "الوحدة 4", file: "Grade9-English-World-Unit-4.pdf", cover: "grade9-english-world-unit-4", size: "645 KB", pages: 9, tag: "It's a fact!" },
+          { n: 5, title: "الوحدة 5", file: "Grade9-English-World-Unit-5.pdf", cover: "grade9-english-world-unit-5", size: "645 KB", pages: 9, tag: "There's a problem." }
+        ]
+      },
+      {
+        id: "ew9-final",
+        subject: "English World 9",
+        title: "الامتحان النهائي - الفصل الأول",
+        term: "ثلاثة نماذج نهائية من 80 علامة، مع الإجابات في آخر كل نموذج",
+        units: "النموذجان 1 و2: الوحدتان 3 و4 · النموذج 3: من الوحدة 3 إلى 5",
+        dir: "files/grade9/english-world/",
+        zip: { file: "Grade9-English-World-Final-PDF.zip", size: "1.8 MB" },
+        models: [
+          { n: 1, title: "النموذج النهائي 1", file: "Grade9-English-World-Final-Model-1.pdf", cover: "grade9-english-world-final-1", size: "635 KB", pages: 10, tag: "Units 3-4" },
+          { n: 2, title: "النموذج النهائي 2", file: "Grade9-English-World-Final-Model-2.pdf", cover: "grade9-english-world-final-2", size: "635 KB", pages: 10, tag: "Units 3-4" },
+          { n: 3, title: "النموذج النهائي 3", file: "Grade9-English-World-Final-Model-3.pdf", cover: "grade9-english-world-final-3", size: "635 KB", pages: 10, tag: "Units 3-5" }
+        ]
       }
     ]
   },
@@ -342,6 +481,33 @@ window.EW_GRADES = [
           { n: 2, title: "الوحدة 2", file: "Grade10-English-World-Unit-2.pdf", cover: "grade10-english-world-unit-2", size: "645 KB", pages: 9, tag: "I am writing to say ..." },
           { n: 3, title: "الوحدة 3", file: "Grade10-English-World-Unit-3.pdf", cover: "grade10-english-world-unit-3", size: "645 KB", pages: 9, tag: "This house believes ..." }
         ]
+      },
+      {
+        id: "ew10-units-2",
+        subject: "English World 10",
+        title: "نماذج الوحدات",
+        term: "نموذج شامل لكل وحدة من 60 علامة: قراءة، معاني، إملاء، قواعد وكتابة",
+        units: "الوحدات من 4 إلى 5",
+        dir: "files/grade10/english-world/",
+        zip: { file: "Grade10-English-World-Units-4-5-PDF.zip", size: "1.2 MB" },
+        models: [
+          { n: 4, title: "الوحدة 4", file: "Grade10-English-World-Unit-4.pdf", cover: "grade10-english-world-unit-4", size: "645 KB", pages: 9, tag: "What career?" },
+          { n: 5, title: "الوحدة 5", file: "Grade10-English-World-Unit-5.pdf", cover: "grade10-english-world-unit-5", size: "645 KB", pages: 9, tag: "Look what they did!" }
+        ]
+      },
+      {
+        id: "ew10-final",
+        subject: "English World 10",
+        title: "الامتحان النهائي - الفصل الأول",
+        term: "ثلاثة نماذج نهائية من 80 علامة، مع الإجابات في آخر كل نموذج",
+        units: "النموذجان 1 و2: الوحدتان 3 و4 · النموذج 3: من الوحدة 3 إلى 5",
+        dir: "files/grade10/english-world/",
+        zip: { file: "Grade10-English-World-Final-PDF.zip", size: "1.8 MB" },
+        models: [
+          { n: 1, title: "النموذج النهائي 1", file: "Grade10-English-World-Final-Model-1.pdf", cover: "grade10-english-world-final-1", size: "635 KB", pages: 10, tag: "Units 3-4" },
+          { n: 2, title: "النموذج النهائي 2", file: "Grade10-English-World-Final-Model-2.pdf", cover: "grade10-english-world-final-2", size: "640 KB", pages: 10, tag: "Units 3-4" },
+          { n: 3, title: "النموذج النهائي 3", file: "Grade10-English-World-Final-Model-3.pdf", cover: "grade10-english-world-final-3", size: "640 KB", pages: 10, tag: "Units 3-5" }
+        ]
       }
     ]
   }
@@ -356,7 +522,7 @@ window.CURRICULA = {
   },
   ew: {
     name: "منهاج English World",
-    desc: "نموذج شامل لكل وحدة من كتاب English World: فقرة قراءة وأسئلتها، معاني إنجليزي-إنجليزي، إملاء، قواعد وكتابة، مع الإجابات وورقة لكل كلمات الوحدة.",
+    desc: "نموذج شامل لكل وحدة من كتاب English World وامتحانات نهائية للفصل الأول من 80 علامة: فقرة قراءة وأسئلتها، معاني إنجليزي-إنجليزي، إملاء، قواعد وكتابة، مع الإجابات وورقة لكل كلمات الوحدة.",
     page: "english-world/",
     grades: window.EW_GRADES
   }
