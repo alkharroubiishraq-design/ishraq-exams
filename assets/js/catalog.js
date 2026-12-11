@@ -322,6 +322,34 @@ window.EW_GRADES = [
           { n: 2, title: "الوحدة 2", file: "Grade4-English-World-Unit-2.pdf", cover: "grade4-english-world-unit-2", size: "630 KB", pages: 7, tag: "In the theatre" },
           { n: 3, title: "الوحدة 3", file: "Grade4-English-World-Unit-3.pdf", cover: "grade4-english-world-unit-3", size: "630 KB", pages: 8, tag: "Water birds" }
         ]
+      },
+      {
+        id: "ew4-units-2",
+        subject: "English World 4",
+        title: "نماذج الوحدات",
+        term: "نموذج شامل لكل وحدة من 30 علامة: قراءة، معاني، إملاء، قواعد وكتابة",
+        units: "الوحدات من 4 إلى 6",
+        dir: "files/grade4/english-world/",
+        zip: { file: "Grade4-English-World-Units-4-6-PDF.zip", size: "1.8 MB" },
+        models: [
+          { n: 4, title: "الوحدة 4", file: "Grade4-English-World-Unit-4.pdf", cover: "grade4-english-world-unit-4", size: "630 KB", pages: 7, tag: "Crafts" },
+          { n: 5, title: "الوحدة 5", file: "Grade4-English-World-Unit-5.pdf", cover: "grade4-english-world-unit-5", size: "635 KB", pages: 7, tag: "All about a show" },
+          { n: 6, title: "الوحدة 6", file: "Grade4-English-World-Unit-6.pdf", cover: "grade4-english-world-unit-6", size: "630 KB", pages: 7, tag: "Changes in nature" }
+        ]
+      },
+      {
+        id: "ew4-final",
+        subject: "English World 4",
+        title: "الامتحان النهائي - الفصل الأول",
+        term: "ثلاثة نماذج نهائية من 80 علامة، مع الإجابات في آخر كل نموذج",
+        units: "النموذجان 1 و2: الوحدتان 3 و4 · النموذج 3: من الوحدة 3 إلى 6",
+        dir: "files/grade4/english-world/",
+        zip: { file: "Grade4-English-World-Final-PDF.zip", size: "1.8 MB" },
+        models: [
+          { n: 1, title: "النموذج النهائي 1", file: "Grade4-English-World-Final-Model-1.pdf", cover: "grade4-english-world-final-1", size: "630 KB", pages: 10, tag: "Units 3-4" },
+          { n: 2, title: "النموذج النهائي 2", file: "Grade4-English-World-Final-Model-2.pdf", cover: "grade4-english-world-final-2", size: "635 KB", pages: 10, tag: "Units 3-4" },
+          { n: 3, title: "النموذج النهائي 3", file: "Grade4-English-World-Final-Model-3.pdf", cover: "grade4-english-world-final-3", size: "635 KB", pages: 10, tag: "Units 3-6" }
+        ]
       }
     ]
   },
