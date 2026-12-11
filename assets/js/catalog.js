@@ -20,8 +20,24 @@ window.GRADES = [
     id: "grade4",
     name: "الصف الرابع",
     num: "4",
-    desc: "نماذج امتحانات منتصف الفصل الأول في اللغة الإنجليزية.",
+    desc: "نماذج الامتحان النهائي وامتحانات منتصف الفصل الأول في اللغة الإنجليزية.",
     collections: [
+      {
+        id: "grade4-english-final",
+        subject: "اللغة الإنجليزية",
+        title: "الامتحان النهائي - الفصل الأول",
+        term: "الفصل الدراسي الأول 2026 / 2027 · خمسة نماذج شاملة من 40 علامة، مع الإجابات في آخر كل نموذج",
+        units: "Welcome والوحدات من 1 إلى 4 و Language booster 1",
+        dir: "files/grade4/english/final/",
+        zip: { file: "Grade4-English-Final-All-PDF.zip", size: "2.9 MB" },
+        models: [
+          { n: 1, title: "النموذج النهائي 1", file: "Grade4-English-Final-Model-1.pdf", cover: "grade4-english-final-1", size: "620 KB", pages: 7, tag: "40 علامة · شامل" },
+          { n: 2, title: "النموذج النهائي 2", file: "Grade4-English-Final-Model-2.pdf", cover: "grade4-english-final-2", size: "620 KB", pages: 7, tag: "40 علامة · شامل" },
+          { n: 3, title: "النموذج النهائي 3", file: "Grade4-English-Final-Model-3.pdf", cover: "grade4-english-final-3", size: "620 KB", pages: 7, tag: "40 علامة · شامل" },
+          { n: 4, title: "النموذج النهائي 4", file: "Grade4-English-Final-Model-4.pdf", cover: "grade4-english-final-4", size: "620 KB", pages: 7, tag: "40 علامة · شامل" },
+          { n: 5, title: "النموذج النهائي 5", file: "Grade4-English-Final-Model-5.pdf", cover: "grade4-english-final-5", size: "620 KB", pages: 7, tag: "40 علامة · شامل" }
+        ]
+      },
       {
         id: "grade4-english-midterm",
         subject: "اللغة الإنجليزية",
@@ -44,8 +60,24 @@ window.GRADES = [
     id: "grade5",
     name: "الصف الخامس",
     num: "5",
-    desc: "نماذج امتحانات منتصف الفصل الأول في اللغة الإنجليزية.",
+    desc: "نماذج الامتحان النهائي وامتحانات منتصف الفصل الأول في اللغة الإنجليزية.",
     collections: [
+      {
+        id: "grade5-english-final",
+        subject: "اللغة الإنجليزية",
+        title: "الامتحان النهائي - الفصل الأول",
+        term: "الفصل الدراسي الأول 2026 / 2027 · خمسة نماذج شاملة من 40 علامة، مع الإجابات في آخر كل نموذج",
+        units: "Welcome والوحدات من 1 إلى 4 و Language boosters",
+        dir: "files/grade5/english/final/",
+        zip: { file: "Grade5-English-Final-All-PDF.zip", size: "3.0 MB" },
+        models: [
+          { n: 1, title: "النموذج النهائي 1", file: "Grade5-English-Final-Model-1.pdf", cover: "grade5-english-final-1", size: "620 KB", pages: 7, tag: "40 علامة · شامل" },
+          { n: 2, title: "النموذج النهائي 2", file: "Grade5-English-Final-Model-2.pdf", cover: "grade5-english-final-2", size: "620 KB", pages: 7, tag: "40 علامة · شامل" },
+          { n: 3, title: "النموذج النهائي 3", file: "Grade5-English-Final-Model-3.pdf", cover: "grade5-english-final-3", size: "620 KB", pages: 7, tag: "40 علامة · شامل" },
+          { n: 4, title: "النموذج النهائي 4", file: "Grade5-English-Final-Model-4.pdf", cover: "grade5-english-final-4", size: "620 KB", pages: 7, tag: "40 علامة · شامل" },
+          { n: 5, title: "النموذج النهائي 5", file: "Grade5-English-Final-Model-5.pdf", cover: "grade5-english-final-5", size: "620 KB", pages: 7, tag: "40 علامة · شامل" }
+        ]
+      },
       {
         id: "grade5-english-midterm",
         subject: "اللغة الإنجليزية",
@@ -68,8 +100,24 @@ window.GRADES = [
     id: "grade6",
     name: "الصف السادس",
     num: "6",
-    desc: "نماذج امتحانات منتصف الفصل الأول في اللغة الإنجليزية.",
+    desc: "نماذج الامتحان النهائي وامتحانات منتصف الفصل الأول في اللغة الإنجليزية.",
     collections: [
+      {
+        id: "grade6-english-final",
+        subject: "اللغة الإنجليزية",
+        title: "الامتحان النهائي - الفصل الأول",
+        term: "الفصل الدراسي الأول 2026 / 2027 · خمسة نماذج شاملة من 40 علامة، مع الإجابات في آخر كل نموذج",
+        units: "Welcome والوحدات من 1 إلى 4 و Language boosters",
+        dir: "files/grade6/english/final/",
+        zip: { file: "Grade6-English-Final-All-PDF.zip", size: "3.0 MB" },
+        models: [
+          { n: 1, title: "النموذج النهائي 1", file: "Grade6-English-Final-Model-1.pdf", cover: "grade6-english-final-1", size: "625 KB", pages: 7, tag: "40 علامة · شامل" },
+          { n: 2, title: "النموذج النهائي 2", file: "Grade6-English-Final-Model-2.pdf", cover: "grade6-english-final-2", size: "625 KB", pages: 7, tag: "40 علامة · شامل" },
+          { n: 3, title: "النموذج النهائي 3", file: "Grade6-English-Final-Model-3.pdf", cover: "grade6-english-final-3", size: "625 KB", pages: 7, tag: "40 علامة · شامل" },
+          { n: 4, title: "النموذج النهائي 4", file: "Grade6-English-Final-Model-4.pdf", cover: "grade6-english-final-4", size: "620 KB", pages: 7, tag: "40 علامة · شامل" },
+          { n: 5, title: "النموذج النهائي 5", file: "Grade6-English-Final-Model-5.pdf", cover: "grade6-english-final-5", size: "625 KB", pages: 7, tag: "40 علامة · شامل" }
+        ]
+      },
       {
         id: "grade6-english-midterm",
         subject: "اللغة الإنجليزية",
@@ -92,8 +140,24 @@ window.GRADES = [
     id: "grade7",
     name: "الصف السابع",
     num: "7",
-    desc: "نماذج امتحانات منتصف الفصل الأول في اللغة الإنجليزية.",
+    desc: "نماذج الامتحان النهائي وامتحانات منتصف الفصل الأول في اللغة الإنجليزية.",
     collections: [
+      {
+        id: "grade7-english-final",
+        subject: "اللغة الإنجليزية",
+        title: "الامتحان النهائي - الفصل الأول",
+        term: "الفصل الدراسي الأول 2026 / 2027 · خمسة نماذج شاملة من 40 علامة، مع الإجابات في آخر كل نموذج",
+        units: "Welcome والوحدات من 1 إلى 4 و Language boosters",
+        dir: "files/grade7/english/final/",
+        zip: { file: "Grade7-English-Final-All-PDF.zip", size: "3.0 MB" },
+        models: [
+          { n: 1, title: "النموذج النهائي 1", file: "Grade7-English-Final-Model-1.pdf", cover: "grade7-english-final-1", size: "620 KB", pages: 7, tag: "40 علامة · شامل" },
+          { n: 2, title: "النموذج النهائي 2", file: "Grade7-English-Final-Model-2.pdf", cover: "grade7-english-final-2", size: "625 KB", pages: 7, tag: "40 علامة · شامل" },
+          { n: 3, title: "النموذج النهائي 3", file: "Grade7-English-Final-Model-3.pdf", cover: "grade7-english-final-3", size: "620 KB", pages: 7, tag: "40 علامة · شامل" },
+          { n: 4, title: "النموذج النهائي 4", file: "Grade7-English-Final-Model-4.pdf", cover: "grade7-english-final-4", size: "625 KB", pages: 7, tag: "40 علامة · شامل" },
+          { n: 5, title: "النموذج النهائي 5", file: "Grade7-English-Final-Model-5.pdf", cover: "grade7-english-final-5", size: "620 KB", pages: 7, tag: "40 علامة · شامل" }
+        ]
+      },
       {
         id: "grade7-english-midterm",
         subject: "اللغة الإنجليزية",
@@ -116,8 +180,24 @@ window.GRADES = [
     id: "grade8",
     name: "الصف الثامن",
     num: "8",
-    desc: "نماذج امتحانات منتصف الفصل الأول في اللغة الإنجليزية.",
+    desc: "نماذج الامتحان النهائي وامتحانات منتصف الفصل الأول في اللغة الإنجليزية.",
     collections: [
+      {
+        id: "grade8-english-final",
+        subject: "اللغة الإنجليزية",
+        title: "الامتحان النهائي - الفصل الأول",
+        term: "الفصل الدراسي الأول 2026 / 2027 · خمسة نماذج شاملة من 80 علامة، مع الإجابات في آخر كل نموذج",
+        units: "الوحدات من 1 إلى 5",
+        dir: "files/grade8/english/final/",
+        zip: { file: "Grade8-English-Final-All-PDF.zip", size: "3.0 MB" },
+        models: [
+          { n: 1, title: "النموذج النهائي 1", file: "Grade8-English-Final-Model-1.pdf", cover: "grade8-english-final-1", size: "630 KB", pages: 8, tag: "80 علامة · شامل" },
+          { n: 2, title: "النموذج النهائي 2", file: "Grade8-English-Final-Model-2.pdf", cover: "grade8-english-final-2", size: "630 KB", pages: 9, tag: "80 علامة · شامل" },
+          { n: 3, title: "النموذج النهائي 3", file: "Grade8-English-Final-Model-3.pdf", cover: "grade8-english-final-3", size: "630 KB", pages: 8, tag: "80 علامة · شامل" },
+          { n: 4, title: "النموذج النهائي 4", file: "Grade8-English-Final-Model-4.pdf", cover: "grade8-english-final-4", size: "630 KB", pages: 9, tag: "80 علامة · شامل" },
+          { n: 5, title: "النموذج النهائي 5", file: "Grade8-English-Final-Model-5.pdf", cover: "grade8-english-final-5", size: "630 KB", pages: 9, tag: "80 علامة · شامل" }
+        ]
+      },
       {
         id: "grade8-english-midterm",
         subject: "اللغة الإنجليزية",
@@ -140,8 +220,24 @@ window.GRADES = [
     id: "grade9",
     name: "الصف التاسع",
     num: "9",
-    desc: "نماذج امتحانات منتصف الفصل الأول في اللغة الإنجليزية.",
+    desc: "نماذج الامتحان النهائي وامتحانات منتصف الفصل الأول في اللغة الإنجليزية.",
     collections: [
+      {
+        id: "grade9-english-final",
+        subject: "اللغة الإنجليزية",
+        title: "الامتحان النهائي - الفصل الأول",
+        term: "الفصل الدراسي الأول 2026 / 2027 · خمسة نماذج شاملة من 80 علامة، مع الإجابات في آخر كل نموذج",
+        units: "الوحدات من 1 إلى 5",
+        dir: "files/grade9/english/final/",
+        zip: { file: "Grade9-English-Final-All-PDF.zip", size: "3.0 MB" },
+        models: [
+          { n: 1, title: "النموذج النهائي 1", file: "Grade9-English-Final-Model-1.pdf", cover: "grade9-english-final-1", size: "635 KB", pages: 9, tag: "80 علامة · شامل" },
+          { n: 2, title: "النموذج النهائي 2", file: "Grade9-English-Final-Model-2.pdf", cover: "grade9-english-final-2", size: "635 KB", pages: 9, tag: "80 علامة · شامل" },
+          { n: 3, title: "النموذج النهائي 3", file: "Grade9-English-Final-Model-3.pdf", cover: "grade9-english-final-3", size: "635 KB", pages: 9, tag: "80 علامة · شامل" },
+          { n: 4, title: "النموذج النهائي 4", file: "Grade9-English-Final-Model-4.pdf", cover: "grade9-english-final-4", size: "635 KB", pages: 9, tag: "80 علامة · شامل" },
+          { n: 5, title: "النموذج النهائي 5", file: "Grade9-English-Final-Model-5.pdf", cover: "grade9-english-final-5", size: "630 KB", pages: 9, tag: "80 علامة · شامل" }
+        ]
+      },
       {
         id: "grade9-english-midterm",
         subject: "اللغة الإنجليزية",
@@ -164,8 +260,24 @@ window.GRADES = [
     id: "grade10",
     name: "الصف العاشر",
     num: "10",
-    desc: "نماذج امتحانات منتصف الفصل الأول في اللغة الإنجليزية.",
+    desc: "نماذج الامتحان النهائي وامتحانات منتصف الفصل الأول في اللغة الإنجليزية.",
     collections: [
+      {
+        id: "grade10-english-final",
+        subject: "اللغة الإنجليزية",
+        title: "الامتحان النهائي - الفصل الأول",
+        term: "الفصل الدراسي الأول 2026 / 2027 · خمسة نماذج شاملة من 80 علامة، مع الإجابات في آخر كل نموذج",
+        units: "الوحدات من 1 إلى 5",
+        dir: "files/grade10/english/final/",
+        zip: { file: "Grade10-English-Final-All-PDF.zip", size: "3.0 MB" },
+        models: [
+          { n: 1, title: "النموذج النهائي 1", file: "Grade10-English-Final-Model-1.pdf", cover: "grade10-english-final-1", size: "635 KB", pages: 9, tag: "80 علامة · شامل" },
+          { n: 2, title: "النموذج النهائي 2", file: "Grade10-English-Final-Model-2.pdf", cover: "grade10-english-final-2", size: "635 KB", pages: 9, tag: "80 علامة · شامل" },
+          { n: 3, title: "النموذج النهائي 3", file: "Grade10-English-Final-Model-3.pdf", cover: "grade10-english-final-3", size: "635 KB", pages: 9, tag: "80 علامة · شامل" },
+          { n: 4, title: "النموذج النهائي 4", file: "Grade10-English-Final-Model-4.pdf", cover: "grade10-english-final-4", size: "635 KB", pages: 9, tag: "80 علامة · شامل" },
+          { n: 5, title: "النموذج النهائي 5", file: "Grade10-English-Final-Model-5.pdf", cover: "grade10-english-final-5", size: "635 KB", pages: 9, tag: "80 علامة · شامل" }
+        ]
+      },
       {
         id: "grade10-english-midterm",
         subject: "اللغة الإنجليزية",
