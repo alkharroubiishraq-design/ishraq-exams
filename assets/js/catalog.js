@@ -341,14 +341,16 @@ window.EW_GRADES = [
         id: "ew4-final",
         subject: "English World 4",
         title: "الامتحان النهائي - الفصل الأول",
-        term: "ثلاثة نماذج نهائية من 80 علامة، مع الإجابات في آخر كل نموذج",
-        units: "النموذجان 1 و2: الوحدتان 3 و4 · النموذج 3: من الوحدة 3 إلى 6",
+        term: "خمسة نماذج نهائية من 40 علامة، مع الإجابات في آخر كل نموذج",
+        units: "النموذجان 1 و2: الوحدتان 3 و4 · النموذج 3: من الوحدة 3 إلى 6 · النموذجان 4 و5: قراءة من الوحدة 3 أو 4 وقواعد من الوحدة 3 إلى 6",
         dir: "files/grade4/english-world/",
-        zip: { file: "Grade4-English-World-Final-PDF.zip", size: "1.8 MB" },
+        zip: { file: "Grade4-English-World-Final-PDF.zip", size: "3.0 MB" },
         models: [
-          { n: 1, title: "النموذج النهائي 1", file: "Grade4-English-World-Final-Model-1.pdf", cover: "grade4-english-world-final-1", size: "630 KB", pages: 10, tag: "Units 3-4" },
-          { n: 2, title: "النموذج النهائي 2", file: "Grade4-English-World-Final-Model-2.pdf", cover: "grade4-english-world-final-2", size: "635 KB", pages: 10, tag: "Units 3-4" },
-          { n: 3, title: "النموذج النهائي 3", file: "Grade4-English-World-Final-Model-3.pdf", cover: "grade4-english-world-final-3", size: "635 KB", pages: 10, tag: "Units 3-6" }
+          { n: 1, title: "النموذج النهائي 1", file: "Grade4-English-World-Final-Model-1.pdf", cover: "grade4-english-world-final-1", size: "620 KB", pages: 7, tag: "Units 3-4" },
+          { n: 2, title: "النموذج النهائي 2", file: "Grade4-English-World-Final-Model-2.pdf", cover: "grade4-english-world-final-2", size: "625 KB", pages: 7, tag: "Units 3-4" },
+          { n: 3, title: "النموذج النهائي 3", file: "Grade4-English-World-Final-Model-3.pdf", cover: "grade4-english-world-final-3", size: "625 KB", pages: 7, tag: "Units 3-6" },
+          { n: 4, title: "النموذج النهائي 4", file: "Grade4-English-World-Final-Model-4.pdf", cover: "grade4-english-world-final-4", size: "620 KB", pages: 7, tag: "Reading: Unit 3" },
+          { n: 5, title: "النموذج النهائي 5", file: "Grade4-English-World-Final-Model-5.pdf", cover: "grade4-english-world-final-5", size: "620 KB", pages: 7, tag: "Reading: Unit 4" }
         ]
       }
     ]
@@ -391,14 +393,16 @@ window.EW_GRADES = [
         id: "ew5-final",
         subject: "English World 5",
         title: "الامتحان النهائي - الفصل الأول",
-        term: "ثلاثة نماذج نهائية من 80 علامة، مع الإجابات في آخر كل نموذج",
-        units: "النموذجان 1 و2: الوحدتان 3 و4 · النموذج 3: من الوحدة 3 إلى 6",
+        term: "خمسة نماذج نهائية من 40 علامة، مع الإجابات في آخر كل نموذج",
+        units: "النموذجان 1 و2: الوحدتان 3 و4 · النموذج 3: من الوحدة 3 إلى 6 · النموذجان 4 و5: قراءة من الوحدة 3 أو 4 وقواعد من الوحدة 3 إلى 6",
         dir: "files/grade5/english-world/",
-        zip: { file: "Grade5-English-World-Final-PDF.zip", size: "1.8 MB" },
+        zip: { file: "Grade5-English-World-Final-PDF.zip", size: "3.0 MB" },
         models: [
-          { n: 1, title: "النموذج النهائي 1", file: "Grade5-English-World-Final-Model-1.pdf", cover: "grade5-english-world-final-1", size: "635 KB", pages: 10, tag: "Units 3-4" },
-          { n: 2, title: "النموذج النهائي 2", file: "Grade5-English-World-Final-Model-2.pdf", cover: "grade5-english-world-final-2", size: "635 KB", pages: 10, tag: "Units 3-4" },
-          { n: 3, title: "النموذج النهائي 3", file: "Grade5-English-World-Final-Model-3.pdf", cover: "grade5-english-world-final-3", size: "635 KB", pages: 10, tag: "Units 3-6" }
+          { n: 1, title: "النموذج النهائي 1", file: "Grade5-English-World-Final-Model-1.pdf", cover: "grade5-english-world-final-1", size: "625 KB", pages: 7, tag: "Units 3-4" },
+          { n: 2, title: "النموذج النهائي 2", file: "Grade5-English-World-Final-Model-2.pdf", cover: "grade5-english-world-final-2", size: "625 KB", pages: 7, tag: "Units 3-4" },
+          { n: 3, title: "النموذج النهائي 3", file: "Grade5-English-World-Final-Model-3.pdf", cover: "grade5-english-world-final-3", size: "625 KB", pages: 7, tag: "Units 3-6" },
+          { n: 4, title: "النموذج النهائي 4", file: "Grade5-English-World-Final-Model-4.pdf", cover: "grade5-english-world-final-4", size: "625 KB", pages: 7, tag: "Reading: Unit 3" },
+          { n: 5, title: "النموذج النهائي 5", file: "Grade5-English-World-Final-Model-5.pdf", cover: "grade5-english-world-final-5", size: "625 KB", pages: 7, tag: "Reading: Unit 4" }
         ]
       }
     ]
@@ -441,14 +445,16 @@ window.EW_GRADES = [
         id: "ew6-final",
         subject: "English World 6",
         title: "الامتحان النهائي - الفصل الأول",
-        term: "ثلاثة نماذج نهائية من 80 علامة، مع الإجابات في آخر كل نموذج",
-        units: "النموذجان 1 و2: الوحدتان 3 و4 · النموذج 3: من الوحدة 3 إلى 6",
+        term: "خمسة نماذج نهائية من 40 علامة، مع الإجابات في آخر كل نموذج",
+        units: "النموذجان 1 و2: الوحدتان 3 و4 · النموذج 3: من الوحدة 3 إلى 6 · النموذجان 4 و5: قراءة من الوحدة 3 أو 4 وقواعد من الوحدة 3 إلى 6",
         dir: "files/grade6/english-world/",
-        zip: { file: "Grade6-English-World-Final-PDF.zip", size: "1.8 MB" },
+        zip: { file: "Grade6-English-World-Final-PDF.zip", size: "3.0 MB" },
         models: [
-          { n: 1, title: "النموذج النهائي 1", file: "Grade6-English-World-Final-Model-1.pdf", cover: "grade6-english-world-final-1", size: "635 KB", pages: 10, tag: "Units 3-4" },
-          { n: 2, title: "النموذج النهائي 2", file: "Grade6-English-World-Final-Model-2.pdf", cover: "grade6-english-world-final-2", size: "635 KB", pages: 10, tag: "Units 3-4" },
-          { n: 3, title: "النموذج النهائي 3", file: "Grade6-English-World-Final-Model-3.pdf", cover: "grade6-english-world-final-3", size: "635 KB", pages: 10, tag: "Units 3-6" }
+          { n: 1, title: "النموذج النهائي 1", file: "Grade6-English-World-Final-Model-1.pdf", cover: "grade6-english-world-final-1", size: "625 KB", pages: 7, tag: "Units 3-4" },
+          { n: 2, title: "النموذج النهائي 2", file: "Grade6-English-World-Final-Model-2.pdf", cover: "grade6-english-world-final-2", size: "625 KB", pages: 7, tag: "Units 3-4" },
+          { n: 3, title: "النموذج النهائي 3", file: "Grade6-English-World-Final-Model-3.pdf", cover: "grade6-english-world-final-3", size: "625 KB", pages: 7, tag: "Units 3-6" },
+          { n: 4, title: "النموذج النهائي 4", file: "Grade6-English-World-Final-Model-4.pdf", cover: "grade6-english-world-final-4", size: "625 KB", pages: 7, tag: "Reading: Unit 3" },
+          { n: 5, title: "النموذج النهائي 5", file: "Grade6-English-World-Final-Model-5.pdf", cover: "grade6-english-world-final-5", size: "625 KB", pages: 7, tag: "Reading: Unit 4" }
         ]
       }
     ]
@@ -491,14 +497,16 @@ window.EW_GRADES = [
         id: "ew7-final",
         subject: "English World 7",
         title: "الامتحان النهائي - الفصل الأول",
-        term: "ثلاثة نماذج نهائية من 80 علامة، مع الإجابات في آخر كل نموذج",
-        units: "النموذجان 1 و2: الوحدتان 3 و4 · النموذج 3: من الوحدة 3 إلى 6",
+        term: "خمسة نماذج نهائية من 40 علامة، مع الإجابات في آخر كل نموذج",
+        units: "النموذجان 1 و2: الوحدتان 3 و4 · النموذج 3: من الوحدة 3 إلى 6 · النموذجان 4 و5: قراءة من الوحدة 3 أو 4 وقواعد من الوحدة 3 إلى 6",
         dir: "files/grade7/english-world/",
-        zip: { file: "Grade7-English-World-Final-PDF.zip", size: "1.8 MB" },
+        zip: { file: "Grade7-English-World-Final-PDF.zip", size: "3.0 MB" },
         models: [
-          { n: 1, title: "النموذج النهائي 1", file: "Grade7-English-World-Final-Model-1.pdf", cover: "grade7-english-world-final-1", size: "635 KB", pages: 10, tag: "Units 3-4" },
-          { n: 2, title: "النموذج النهائي 2", file: "Grade7-English-World-Final-Model-2.pdf", cover: "grade7-english-world-final-2", size: "635 KB", pages: 10, tag: "Units 3-4" },
-          { n: 3, title: "النموذج النهائي 3", file: "Grade7-English-World-Final-Model-3.pdf", cover: "grade7-english-world-final-3", size: "635 KB", pages: 10, tag: "Units 3-6" }
+          { n: 1, title: "النموذج النهائي 1", file: "Grade7-English-World-Final-Model-1.pdf", cover: "grade7-english-world-final-1", size: "625 KB", pages: 7, tag: "Units 3-4" },
+          { n: 2, title: "النموذج النهائي 2", file: "Grade7-English-World-Final-Model-2.pdf", cover: "grade7-english-world-final-2", size: "625 KB", pages: 7, tag: "Units 3-4" },
+          { n: 3, title: "النموذج النهائي 3", file: "Grade7-English-World-Final-Model-3.pdf", cover: "grade7-english-world-final-3", size: "625 KB", pages: 7, tag: "Units 3-6" },
+          { n: 4, title: "النموذج النهائي 4", file: "Grade7-English-World-Final-Model-4.pdf", cover: "grade7-english-world-final-4", size: "625 KB", pages: 7, tag: "Reading: Unit 3" },
+          { n: 5, title: "النموذج النهائي 5", file: "Grade7-English-World-Final-Model-5.pdf", cover: "grade7-english-world-final-5", size: "625 KB", pages: 7, tag: "Reading: Unit 4" }
         ]
       }
     ]
@@ -541,14 +549,16 @@ window.EW_GRADES = [
         id: "ew8-final",
         subject: "English World 8",
         title: "الامتحان النهائي - الفصل الأول",
-        term: "ثلاثة نماذج نهائية من 80 علامة، مع الإجابات في آخر كل نموذج",
-        units: "النموذجان 1 و2: الوحدتان 3 و4 · النموذج 3: من الوحدة 3 إلى 6",
+        term: "خمسة نماذج نهائية من 80 علامة، مع الإجابات في آخر كل نموذج",
+        units: "النموذجان 1 و2: الوحدتان 3 و4 · النموذج 3: من الوحدة 3 إلى 6 · النموذجان 4 و5: قراءة من الوحدة 3 أو 4 وقواعد من الوحدة 3 إلى 6",
         dir: "files/grade8/english-world/",
-        zip: { file: "Grade8-English-World-Final-PDF.zip", size: "1.8 MB" },
+        zip: { file: "Grade8-English-World-Final-PDF.zip", size: "3.0 MB" },
         models: [
           { n: 1, title: "النموذج النهائي 1", file: "Grade8-English-World-Final-Model-1.pdf", cover: "grade8-english-world-final-1", size: "635 KB", pages: 10, tag: "Units 3-4" },
           { n: 2, title: "النموذج النهائي 2", file: "Grade8-English-World-Final-Model-2.pdf", cover: "grade8-english-world-final-2", size: "640 KB", pages: 10, tag: "Units 3-4" },
-          { n: 3, title: "النموذج النهائي 3", file: "Grade8-English-World-Final-Model-3.pdf", cover: "grade8-english-world-final-3", size: "635 KB", pages: 10, tag: "Units 3-6" }
+          { n: 3, title: "النموذج النهائي 3", file: "Grade8-English-World-Final-Model-3.pdf", cover: "grade8-english-world-final-3", size: "635 KB", pages: 10, tag: "Units 3-6" },
+          { n: 4, title: "النموذج النهائي 4", file: "Grade8-English-World-Final-Model-4.pdf", cover: "grade8-english-world-final-4", size: "635 KB", pages: 10, tag: "Reading: Unit 3" },
+          { n: 5, title: "النموذج النهائي 5", file: "Grade8-English-World-Final-Model-5.pdf", cover: "grade8-english-world-final-5", size: "635 KB", pages: 10, tag: "Reading: Unit 4" }
         ]
       }
     ]
@@ -590,14 +600,16 @@ window.EW_GRADES = [
         id: "ew9-final",
         subject: "English World 9",
         title: "الامتحان النهائي - الفصل الأول",
-        term: "ثلاثة نماذج نهائية من 80 علامة، مع الإجابات في آخر كل نموذج",
-        units: "النموذجان 1 و2: الوحدتان 3 و4 · النموذج 3: من الوحدة 3 إلى 5",
+        term: "خمسة نماذج نهائية من 80 علامة، مع الإجابات في آخر كل نموذج",
+        units: "النموذجان 1 و2: الوحدتان 3 و4 · النموذج 3: من الوحدة 3 إلى 5 · النموذجان 4 و5: قراءة من الوحدة 3 أو 4 وقواعد من الوحدة 3 إلى 5",
         dir: "files/grade9/english-world/",
-        zip: { file: "Grade9-English-World-Final-PDF.zip", size: "1.8 MB" },
+        zip: { file: "Grade9-English-World-Final-PDF.zip", size: "3.0 MB" },
         models: [
           { n: 1, title: "النموذج النهائي 1", file: "Grade9-English-World-Final-Model-1.pdf", cover: "grade9-english-world-final-1", size: "635 KB", pages: 10, tag: "Units 3-4" },
           { n: 2, title: "النموذج النهائي 2", file: "Grade9-English-World-Final-Model-2.pdf", cover: "grade9-english-world-final-2", size: "635 KB", pages: 10, tag: "Units 3-4" },
-          { n: 3, title: "النموذج النهائي 3", file: "Grade9-English-World-Final-Model-3.pdf", cover: "grade9-english-world-final-3", size: "635 KB", pages: 10, tag: "Units 3-5" }
+          { n: 3, title: "النموذج النهائي 3", file: "Grade9-English-World-Final-Model-3.pdf", cover: "grade9-english-world-final-3", size: "635 KB", pages: 10, tag: "Units 3-5" },
+          { n: 4, title: "النموذج النهائي 4", file: "Grade9-English-World-Final-Model-4.pdf", cover: "grade9-english-world-final-4", size: "635 KB", pages: 10, tag: "Reading: Unit 3" },
+          { n: 5, title: "النموذج النهائي 5", file: "Grade9-English-World-Final-Model-5.pdf", cover: "grade9-english-world-final-5", size: "635 KB", pages: 10, tag: "Reading: Unit 4" }
         ]
       }
     ]
@@ -639,14 +651,16 @@ window.EW_GRADES = [
         id: "ew10-final",
         subject: "English World 10",
         title: "الامتحان النهائي - الفصل الأول",
-        term: "ثلاثة نماذج نهائية من 80 علامة، مع الإجابات في آخر كل نموذج",
-        units: "النموذجان 1 و2: الوحدتان 3 و4 · النموذج 3: من الوحدة 3 إلى 5",
+        term: "خمسة نماذج نهائية من 80 علامة، مع الإجابات في آخر كل نموذج",
+        units: "النموذجان 1 و2: الوحدتان 3 و4 · النموذج 3: من الوحدة 3 إلى 5 · النموذجان 4 و5: قراءة من الوحدة 3 أو 4 وقواعد من الوحدة 3 إلى 5",
         dir: "files/grade10/english-world/",
-        zip: { file: "Grade10-English-World-Final-PDF.zip", size: "1.8 MB" },
+        zip: { file: "Grade10-English-World-Final-PDF.zip", size: "3.0 MB" },
         models: [
           { n: 1, title: "النموذج النهائي 1", file: "Grade10-English-World-Final-Model-1.pdf", cover: "grade10-english-world-final-1", size: "635 KB", pages: 10, tag: "Units 3-4" },
           { n: 2, title: "النموذج النهائي 2", file: "Grade10-English-World-Final-Model-2.pdf", cover: "grade10-english-world-final-2", size: "640 KB", pages: 10, tag: "Units 3-4" },
-          { n: 3, title: "النموذج النهائي 3", file: "Grade10-English-World-Final-Model-3.pdf", cover: "grade10-english-world-final-3", size: "640 KB", pages: 10, tag: "Units 3-5" }
+          { n: 3, title: "النموذج النهائي 3", file: "Grade10-English-World-Final-Model-3.pdf", cover: "grade10-english-world-final-3", size: "640 KB", pages: 10, tag: "Units 3-5" },
+          { n: 4, title: "النموذج النهائي 4", file: "Grade10-English-World-Final-Model-4.pdf", cover: "grade10-english-world-final-4", size: "635 KB", pages: 10, tag: "Reading: Unit 3" },
+          { n: 5, title: "النموذج النهائي 5", file: "Grade10-English-World-Final-Model-5.pdf", cover: "grade10-english-world-final-5", size: "635 KB", pages: 10, tag: "Reading: Unit 4" }
         ]
       }
     ]
