@@ -17,6 +17,78 @@ window.SITE = {
 
 window.GRADES = [
   {
+    id: "grade1",
+    name: "الصف الأول",
+    num: "1",
+    desc: "نماذج الامتحان النهائي للفصل الأول في اللغة الإنجليزية.",
+    collections: [
+      {
+        id: "grade1-english-final",
+        subject: "اللغة الإنجليزية",
+        title: "الامتحان النهائي - الفصل الأول",
+        term: "الفصل الدراسي الأول 2026 / 2027 · خمسة نماذج شاملة من 20 علامة، مع الإجابات في آخر كل نموذج",
+        units: "Welcome والوحدات من 1 إلى 4",
+        dir: "files/grade1/english/final/",
+        zip: { file: "Grade1-English-Final-All-PDF.zip", size: "3.3 MB" },
+        models: [
+          { n: 1, title: "النموذج النهائي 1", file: "Grade1-English-Final-Model-1.pdf", cover: "grade1-english-final-1", size: "721 KB", pages: 4, tag: "20 علامة · من الكتاب" },
+          { n: 2, title: "النموذج النهائي 2", file: "Grade1-English-Final-Model-2.pdf", cover: "grade1-english-final-2", size: "686 KB", pages: 4, tag: "20 علامة · من الكتاب" },
+          { n: 3, title: "النموذج النهائي 3", file: "Grade1-English-Final-Model-3.pdf", cover: "grade1-english-final-3", size: "702 KB", pages: 4, tag: "20 علامة · من الكتاب" },
+          { n: 4, title: "النموذج النهائي 4", file: "Grade1-English-Final-Model-4.pdf", cover: "grade1-english-final-4", size: "719 KB", pages: 4, tag: "20 علامة · من الكتاب" },
+          { n: 5, title: "النموذج النهائي 5", file: "Grade1-English-Final-Model-5.pdf", cover: "grade1-english-final-5", size: "701 KB", pages: 4, tag: "20 علامة · من الكتاب" }
+        ]
+      }
+    ]
+  },
+  {
+    id: "grade2",
+    name: "الصف الثاني",
+    num: "2",
+    desc: "نماذج الامتحان النهائي للفصل الأول في اللغة الإنجليزية.",
+    collections: [
+      {
+        id: "grade2-english-final",
+        subject: "اللغة الإنجليزية",
+        title: "الامتحان النهائي - الفصل الأول",
+        term: "الفصل الدراسي الأول 2026 / 2027 · خمسة نماذج شاملة من 25 علامة، مع الإجابات في آخر كل نموذج",
+        units: "Welcome والوحدات من 1 إلى 4",
+        dir: "files/grade2/english/final/",
+        zip: { file: "Grade2-English-Final-All-PDF.zip", size: "3.3 MB" },
+        models: [
+          { n: 1, title: "النموذج النهائي 1", file: "Grade2-English-Final-Model-1.pdf", cover: "grade2-english-final-1", size: "700 KB", pages: 4, tag: "25 علامة · من الكتاب" },
+          { n: 2, title: "النموذج النهائي 2", file: "Grade2-English-Final-Model-2.pdf", cover: "grade2-english-final-2", size: "690 KB", pages: 4, tag: "25 علامة · من الكتاب" },
+          { n: 3, title: "النموذج النهائي 3", file: "Grade2-English-Final-Model-3.pdf", cover: "grade2-english-final-3", size: "698 KB", pages: 4, tag: "25 علامة · من الكتاب" },
+          { n: 4, title: "النموذج النهائي 4", file: "Grade2-English-Final-Model-4.pdf", cover: "grade2-english-final-4", size: "694 KB", pages: 4, tag: "25 علامة · من الكتاب" },
+          { n: 5, title: "النموذج النهائي 5", file: "Grade2-English-Final-Model-5.pdf", cover: "grade2-english-final-5", size: "684 KB", pages: 4, tag: "25 علامة · من الكتاب" }
+        ]
+      }
+    ]
+  },
+  {
+    id: "grade3",
+    name: "الصف الثالث",
+    num: "3",
+    desc: "نماذج الامتحان النهائي للفصل الأول في اللغة الإنجليزية.",
+    collections: [
+      {
+        id: "grade3-english-final",
+        subject: "اللغة الإنجليزية",
+        title: "الامتحان النهائي - الفصل الأول",
+        term: "الفصل الدراسي الأول 2026 / 2027 · خمسة نماذج شاملة من 25 علامة، مع الإجابات في آخر كل نموذج",
+        units: "Welcome والوحدات من 1 إلى 4",
+        dir: "files/grade3/english/final/",
+        zip: { file: "Grade3-English-Final-All-PDF.zip", size: "3.4 MB" },
+        models: [
+          { n: 1, title: "النموذج النهائي 1", file: "Grade3-English-Final-Model-1.pdf", cover: "grade3-english-final-1", size: "730 KB", pages: 4, tag: "25 علامة · من الكتاب" },
+          { n: 2, title: "النموذج النهائي 2", file: "Grade3-English-Final-Model-2.pdf", cover: "grade3-english-final-2", size: "720 KB", pages: 4, tag: "25 علامة · من الكتاب" },
+          { n: 3, title: "النموذج النهائي 3", file: "Grade3-English-Final-Model-3.pdf", cover: "grade3-english-final-3", size: "719 KB", pages: 4, tag: "25 علامة · من الكتاب" },
+          { n: 4, title: "النموذج النهائي 4", file: "Grade3-English-Final-Model-4.pdf", cover: "grade3-english-final-4", size: "706 KB", pages: 4, tag: "25 علامة · من الكتاب" },
+          { n: 5, title: "النموذج النهائي 5", file: "Grade3-English-Final-Model-5.pdf", cover: "grade3-english-final-5", size: "713 KB", pages: 4, tag: "25 علامة · من الكتاب" }
+        ]
+      }
+    ]
+  },
+  {
     id: "grade4",
     name: "الصف الرابع",
     num: "4",
